@@ -5,7 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Get Better Everyday</title>
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#f5f7fc">
+<meta name="theme-color" content="#07040f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -102,25 +105,96 @@ textarea{width:100%;height:90px;margin-top:10px;font-size:13px;resize:vertical}
 @keyframes shake{0%,100%{transform:translate(0)}20%{transform:translate(-9px,5px)}40%{transform:translate(8px,-6px)}60%{transform:translate(-6px,-4px)}80%{transform:translate(5px,6px)}}
 .avh{display:block;width:60px;height:60px;border-radius:50%;background:var(--bar)}.avp{display:block;width:170px;height:170px;margin:0 auto 6px;border-radius:50%;background:var(--bar)}.opts{display:flex;flex-wrap:wrap;gap:8px}.opt{display:flex;align-items:center;gap:6px;padding:8px 11px;font-size:14px;font-weight:600;background:var(--bg);color:var(--ink);border:1px solid var(--line)}.opt small{color:var(--mute);font-weight:600}.opt.on{border-color:var(--a1);box-shadow:0 0 0 2px var(--glow)}.sw{width:15px;height:15px;border-radius:50%;border:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){.wheelbox svg{transition:none}}
+
+/* dark purple theme */
+:root{color-scheme:dark;--bg:#07040f;--card:#150b2d;--ink:#f3eeff;--mute:#a196c4;--line:rgba(139,92,246,.3);--a1:#8b5cf6;--a2:#22a7f0;--bar:#2a1d4d;--good:#2ee6a0;--bad:#ff5d7a;--glow:rgba(124,58,237,.4)}
+body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#07040f;background-image:radial-gradient(120% 55% at 85% -8%,rgba(124,58,237,.42),transparent 62%),radial-gradient(90% 45% at 0% 0%,rgba(37,99,235,.2),transparent 55%);background-attachment:fixed;color:var(--ink)}
+main{padding:12px 14px 130px}
+.card{background:linear-gradient(160deg,rgba(34,19,68,.9),rgba(14,8,32,.94));border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.hero{background:linear-gradient(160deg,rgba(40,21,82,.94),rgba(12,7,28,.96));border:1.5px solid rgba(167,139,250,.6);box-shadow:0 0 34px rgba(124,58,237,.4),inset 0 0 30px rgba(124,58,237,.12)}
+select,input,textarea{background:rgba(255,255,255,.06);color:#fff}
+select option{background:#150b2d;color:#fff}
+button{background:linear-gradient(135deg,#7c3aed,#a855f7);box-shadow:0 0 18px rgba(139,92,246,.45)}
+button.alt{background:transparent;border:1.5px solid #8b5cf6;color:#fff;box-shadow:none}
+.bar{background:#241848}.bar i{background:linear-gradient(90deg,#3b5bff,#22a7f0)}
+.tt{background:linear-gradient(135deg,#5b2de0,#7c3aed);font-size:12px}
+.opt{background:rgba(255,255,255,.05);color:var(--ink)}
+.hd{display:flex;justify-content:space-between;align-items:flex-start;padding:4px 2px 6px}
+.brand{display:flex;align-items:center;gap:10px}
+.crown{width:46px;color:#a855f7;filter:drop-shadow(0 0 8px rgba(168,85,247,.8))}
+.wm{font-size:31px;font-weight:800;line-height:1;color:#fff;letter-spacing:-.5px}.wm b{color:#a855f7}
+.tg{color:var(--mute);font-size:13px;margin-top:4px}
+.hb{display:flex;gap:8px}
+.ib{position:relative;width:42px;height:42px;padding:0;border-radius:50%;background:rgba(34,19,68,.85);border:1px solid var(--line);box-shadow:none;display:grid;place-items:center}
+.ib svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dot{position:absolute;top:8px;right:9px;width:9px;height:9px;border-radius:50%;background:#ff4d6d}
+.pt{display:flex;align-items:center;gap:12px}
+.avw{position:relative;flex:none}
+.avh{width:72px;height:72px;border:2.5px solid #a78bfa;box-shadow:0 0 18px rgba(124,58,237,.7)}
+.pen{position:absolute;right:-4px;bottom:-4px;width:26px;height:26px;padding:0;border-radius:50%;display:grid;place-items:center}
+.pen svg{width:13px;height:13px}
+.pm{min-width:0;flex:1}
+.name{font-size:19px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trow{margin-top:4px}
+.ring{width:100px;height:100px;flex:none;filter:drop-shadow(0 0 10px rgba(124,58,237,.6))}
+.rt{fill:#fff}.rt.up{fill:var(--good)}.rt.dn{fill:var(--bad)}
+.s4{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px}
+.s4i{display:grid;justify-items:center;gap:2px;padding:0 2px;border-left:1px solid var(--line);font-size:11.5px;color:var(--mute);text-align:center}
+.s4i:first-child{border-left:0}
+.s4i b{font-size:17px;color:#fff}
+.si{width:22px;height:22px;stroke:#a855f7;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.goal{display:flex;align-items:center;gap:12px;padding:13px;border-radius:20px;border:1.5px solid rgba(167,139,250,.5);background:linear-gradient(90deg,rgba(76,29,149,.6),rgba(24,12,52,.88));box-shadow:0 0 24px rgba(124,58,237,.3);cursor:pointer}
+.gi{width:46px;height:46px;border-radius:14px;background:rgba(0,0,0,.35);display:grid;place-items:center;flex:none}
+.gi svg{width:28px;height:28px;fill:#facc15;stroke:#facc15;stroke-width:1.5;stroke-linejoin:round}
+.gtx{display:grid;gap:1px;flex:1;min-width:0}
+.gt{color:#a78bfa;font-weight:700;font-size:15px}
+.goal .msg{margin:0;font-size:13.5px}
+.chev{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sh{display:flex;justify-content:space-between;align-items:center;margin:8px 2px 0}
+.sh h2{margin:0;display:flex;align-items:center;gap:8px;font-size:21px}
+.sh h2 svg{width:24px;height:24px;stroke:#a855f7;fill:none;stroke-width:2.6;stroke-linecap:round}
+.lk{background:none;box-shadow:none;color:#a855f7;padding:4px;font-size:14px}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sc{display:grid;grid-template-columns:38px 1fr;gap:6px 8px;align-items:center;padding:10px;border-radius:18px;background:linear-gradient(160deg,rgba(34,19,68,.9),rgba(14,8,32,.94));border:1px solid var(--line)}
+.ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center}
+.ico svg{width:22px;height:22px}
+.sb{min-width:0}.sb .top{margin-bottom:5px;gap:4px}
+.sb b{font-size:12.5px;line-height:1.15}
+.sb .lv{font-size:11px;background:rgba(139,92,246,.28);padding:1px 7px;border-radius:99px;white-space:nowrap;color:#d8c8ff}
+.sx{grid-column:1/-1;font-size:11px}
+.sh2{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.sh2 h2{margin:0;font-size:21px}
+.pl{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#a855f7);display:grid;place-items:center;font-size:22px;font-weight:700;box-shadow:0 0 14px rgba(124,58,237,.6)}
+.fld{flex:1 1 140px;display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.fld svg{width:20px;height:20px;stroke:#8b9cff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.fld select,.fld input{border:0;background:transparent;padding:12px 0;flex:1;min-width:0}
+.nav{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);max-width:536px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:7px;border-radius:26px;background:rgba(20,10,42,.93);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 30px rgba(124,58,237,.3);z-index:20}
+.nav button{background:none;box-shadow:none;color:var(--mute);display:grid;justify-items:center;gap:3px;font-size:11.5px;font-weight:600;padding:8px 2px;border-radius:19px}
+.nav svg{width:22px;height:22px}
+.nav button.on{color:#fff;background:linear-gradient(180deg,rgba(139,92,246,.38),rgba(139,92,246,.08));box-shadow:inset 0 -3px 0 #8b5cf6,0 0 16px rgba(139,92,246,.35)}
+.sheet{position:fixed;inset:0;z-index:55;background:rgba(4,2,12,.72);display:grid;align-items:end;padding:env(safe-area-inset-top,0px) 12px calc(env(safe-area-inset-bottom,0px) + 12px)}
+.shb{max-width:536px;width:100%;margin:0 auto;max-height:70vh;overflow:auto;background:#150b2d;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 0 40px rgba(124,58,237,.4)}
 </style>
 </head>
 <body>
 <main>
-  <header><div class="tag">System</div><h1>Get Better Everyday</h1></header>
-  <nav class="tabs">
-    <button data-a="tab" data-k="home" id="t-home">Home</button>
-    <button data-a="tab" data-k="spin" id="t-spin">Spin</button>
-    <button data-a="tab" data-k="coins" id="t-coins">Coins</button>
-    <button data-a="tab" data-k="avatar" id="t-avatar">Avatar</button>
-    <button data-a="tab" data-k="board" id="t-board">Board</button>
-    <button data-a="tab" data-k="backup" id="t-backup">Backup</button>
-  </nav>
+  <header class="hd">
+    <div class="brand">
+      <svg class="crown" viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 31L3 11l10 8 11-14 11 14 10-8-2 20z"/><path d="M5 36h38"/></svg>
+      <div><div class="wm">Get<b>Better</b></div><div class="tg">Improve. Achieve. Grow.</div></div>
+    </div>
+    <div class="hb">
+      <button class="ib" data-a="bell" aria-label="Recent events"><svg viewBox="0 0 24 24"><path d="M6 17v-6a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21a2 2 0 0 0 4 0"/></svg><i class="dot" id="dot" hidden></i></button>
+      <button class="ib" data-a="tab" data-k="profile" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg></button>
+    </div>
+  </header>
   <div class="note" id="note" aria-live="polite"></div>
 
   <div class="pg" id="p-home">
     <section class="card hero">
-      <div class="top">
-        <div><svg id="avh" class="avh" viewBox="0 0 100 100" aria-hidden="true"></svg><div class="name" id="pn" style="margin-top:6px">KingJaguarXD</div><div id="ttr" style="margin-top:4px"></div><div class="chips" id="chips"></div></div>
+      <div class="pt">
+        <div class="avw"><svg id="avh" class="avh" viewBox="0 0 100 100" aria-hidden="true"></svg><button class="pen" data-a="tab" data-k="profile" aria-label="Change profile picture"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></button></div>
+        <div class="pm"><div class="name" id="pn"></div><div class="trow" id="ttr"></div><div class="chips" id="chips"></div></div>
         <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
           <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--a1)"/><stop offset="1" style="stop-color:var(--a2)"/></linearGradient></defs>
           <circle cx="60" cy="60" r="52" fill="none" stroke="var(--bar)" stroke-width="9"/>
@@ -128,21 +202,25 @@ textarea{width:100%;height:90px;margin-top:10px;font-size:13px;resize:vertical}
           <text id="rt" class="rt" x="60" y="62" text-anchor="middle" dominant-baseline="central"></text>
         </svg>
       </div>
-      <div class="stats">
-        <div class="stat"><span class="mute">Level</span><b id="lvl"></b></div>
-        <div class="stat"><span class="mute">Coins</span><b id="coins"></b></div>
-        <div class="stat"><span class="mute">Total exp</span><b id="tot"></b></div>
-        <div class="stat"><span class="mute">Today’s exp</span><b id="tod"></b></div>
+      <div class="s4">
+        <div class="s4i"><svg class="si" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg><span>Level</span><b id="lvl"></b></div>
+        <div class="s4i"><svg class="si" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5h4a1.5 1.5 0 0 1 0 3h-3"/></svg><span>Coins</span><b id="coins"></b></div>
+        <div class="s4i"><svg class="si" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5v1a3 3 0 0 0 3 3M16 6h3v1a3 3 0 0 1-3 3M12 13v4M9 20h6"/></svg><span>Total exp</span><b id="tot"></b></div>
+        <div class="s4i"><svg class="si" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>Today’s exp</span><b id="tod"></b></div>
       </div>
-      <div class="top mute"><span>Today’s goal</span><span id="dtxt"></span></div>
-      <div class="msg" id="msg"></div>
     </section>
+    <div class="goal" data-a="bell" role="button" tabindex="0">
+      <span class="gi"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+      <span class="gtx"><span class="gt">Today’s goal</span><span class="msg" id="msg"></span><span class="mute" id="dtxt"></span></span>
+      <svg class="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+    </div>
     <section class="card" id="chc" hidden><h2>Sunday challenges</h2><div id="chl"></div><div class="mute" style="margin-top:8px">Finish before midnight. Missing one costs you.</div></section>
-    <section class="card"><h2>Subjects</h2><div id="subs"></div></section>
+    <div class="sh"><h2><svg viewBox="0 0 24 24"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>Subjects</h2><button class="lk" data-a="subs">View all →</button></div>
+    <div class="sg" id="subs"></div>
     <section class="card">
-      <h2>Add exp</h2>
-      <div class="form"><select id="sel" aria-label="Subject"></select><input id="amt" type="number" inputmode="numeric" min="1" placeholder="Exp" aria-label="Exp amount"></div>
-      <div class="row"><button id="add">Add exp</button><button class="alt" id="undo">Undo last</button></div>
+      <div class="sh2"><span class="pl">+</span><h2>Add exp</h2></div>
+      <div class="form"><label class="fld"><svg viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg><select id="sel" aria-label="Subject"></select></label><label class="fld"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><input id="amt" type="number" inputmode="numeric" min="1" placeholder="Exp" aria-label="Exp amount"></label></div>
+      <div class="row"><button id="add">+ Add exp</button><button class="alt" id="undo">↺ Undo last</button></div>
     </section>
     <section class="card" id="evc"><h2>Rank history</h2><div id="evs"></div></section>
   </div>
@@ -173,6 +251,7 @@ textarea{width:100%;height:90px;margin-top:10px;font-size:13px;resize:vertical}
   </div>
 
   <div class="pg" id="p-avatar">
+    <section class="card"><h2>Profile picture</h2><div class="mute">Add your own photo. It shows on your Home card. Friends see your avatar on the leaderboard.</div><div class="row"><button id="pfpb">Choose photo</button><button class="alt" id="pfpx">Remove</button></div><input type="file" id="pfpf" accept="image/*" hidden></section>
     <section class="card"><h2>Your avatar</h2><svg id="avp" class="avp" viewBox="0 0 100 100" aria-label="Avatar preview"></svg><div id="avo"></div></section>
     <section class="card"><h2>Titles</h2><div class="mute" id="tcnt"></div><div id="ttl" style="margin-top:10px"></div></section>
   </div>
@@ -198,6 +277,13 @@ textarea{width:100%;height:90px;margin-top:10px;font-size:13px;resize:vertical}
     </section>
   </div>
 </main>
+<nav class="nav" aria-label="Main">
+  <button data-a="tab" data-k="home" id="t-home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span></button>
+  <button data-a="tab" data-k="spin" id="t-spin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v16M4 12h16M6.3 6.3l11.4 11.4M17.7 6.3L6.3 17.7"/></svg><span>Spin</span></button>
+  <button data-a="tab" data-k="coins" id="t-coins"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5h4a1.5 1.5 0 0 1 0 3h-3"/></svg><span>Coins</span></button>
+  <button data-a="tab" data-k="board" id="t-board"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M15 15a5 5 0 0 1 6 5"/></svg><span>Friends</span></button>
+  <button data-a="tab" data-k="profile" id="t-profile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profile</span></button>
+</nav>
 
 <script>
 const R=["F","E","D","C","B","A","AA","AAA","S","SS","SSS","SL","L","U","UL","G","SG","LG","UG","GG"];
@@ -237,6 +323,7 @@ function norm(o){
   if(!Number.isFinite(o.xs))o.xs=0;
   if(!Array.isArray(o.tu))o.tu=[];
   if(typeof o.title!=="string")o.title="";
+  if(typeof o.pfp!=="string"||o.pfp.length>300000||!/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(o.pfp))o.pfp="";
   o.name=typeof o.name==="string"&&o.name.trim()?o.name.trim().slice(0,16):(Object.keys(o.log).length?"KingJaguarXD":"Player");
   Object.keys(AV).forEach(k=>{if(!AV[k].some(x=>x[0]===o.av[k]))o.av[k]=AVD[k];});
   const fr={};Object.values(o.fr&&typeof o.fr==="object"?o.fr:{}).forEach(c=>{const d=cleanCard(c);if(d)fr[d.n.toLowerCase()]=d;});o.fr=fr;
@@ -311,7 +398,9 @@ function message(e,q){
 
 function render(){
   const t=today(),e=st.log[t]||0,q=Q[st.ri],tag=st.mod>0?"+":st.mod<0?"-":"";
-  ["home","spin","coins","avatar","board","backup"].forEach(k=>{$("p-"+k).hidden=k!==tab;$("t-"+k).className=k===tab?"on":"";});
+  const vis={home:["home"],spin:["spin"],coins:["coins"],board:["board"],profile:["avatar","backup"]};
+  ["home","spin","coins","board","avatar","backup"].forEach(k=>{$("p-"+k).hidden=!vis[tab].includes(k);});
+  ["home","spin","coins","board","profile"].forEach(k=>{$("t-"+k).className=k===tab?"on":"";});
   const lab=R[st.ri]+tag,rt=$("rt"),p=Math.min(1,e/q);
   rt.textContent=lab;rt.setAttribute("class","rt "+(st.mod>0?"up":st.mod<0?"dn":""));
   rt.style.fontSize=(lab.length>3?28:lab.length>2?34:42)+"px";
@@ -326,16 +415,17 @@ function render(){
   const a=st.act.d===t?st.act:{};
   $("chips").innerHTML=(a.b?`<span class="chip">${a.b}x exp</span>`:"")+(a.u?`<span class="chip">URP</span>`:"")+(st.inv.RP?`<span class="chip">RP x${st.inv.RP}</span>`:"");
   $("subs").innerHTML=S.map(s=>{
-    const v=info(st.subs[s]),pct=v.max?100:v.cur/v.need*100;
+    const v=info(st.subs[s]),pct=v.max?100:v.cur/v.need*100,ic=SI[s];
     const txt=v.max?"Max level for now":f(v.cur)+" / "+f(v.need)+" exp to next level";
-    return `<div class="sub"><div class="top"><b>${s}</b><span class="lv">Lvl ${v.l}</span></div><div class="bar"><i style="width:${pct}%"></i></div><div class="mute" style="margin-top:6px">${txt}</div></div>`;
+    return `<div class="sc"><div class="ico" style="background:${ic[0]}"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ic[1]}</svg></div><div class="sb"><div class="top"><b>${s}</b><span class="lv">Lvl ${v.l}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div><div class="mute sx">${txt}</div></div>`;
   }).join("");
   $("evc").hidden=!st.ev.length;
   $("evs").innerHTML=st.ev.map(x=>`<div class="li mute">${esc(x)}</div>`).join("");
   const sp=$("spinb"),xs=st.xs||0;sp.disabled=(st.spin===t&&!xs)||busy;sp.textContent=st.spin!==t?"Spin the wheel":xs?"Bonus spin ("+xs+")":"Spun today. Come back tomorrow";
   const wc=st.wk&&st.wk.d===t?st.wk.c:[];$("chc").hidden=!wc.length;
   $("chl").innerHTML=wc.map((x,i)=>`<div class="li"><div><b>${x.boss?"Boss":"Weekly"} · ${x.s}</b>${x.tag?` <span class="mute">(${x.tag})</span>`:""}<div>${esc(x.t)}</div><div class="mute">Reward: ${x.boss?"500 exp + bonus spin":"100 exp"}. Miss it: ${x.boss?"-1,000 coins, -1 level":"-300 coins"}</div></div>${x.done?`<span class="lv">Done</span>`:`<button class="sm" data-a="cdone" data-k="${i}">Done</button>`}</div>`).join("");
-  $("avh").innerHTML=avatar(st.av);$("avp").innerHTML=avatar(st.av);
+  $("avh").innerHTML=st.pfp?`<image href="${st.pfp}" width="100" height="100" preserveAspectRatio="xMidYMid slice"/>`:avatar(st.av);$("avp").innerHTML=avatar(st.av);
+  $("dot").hidden=!(st.ev.length>(st.evs||0));
   const tc=tctx(),nu=TT.filter(x=>x[3](tc)&&!st.tu.includes(x[0]));
   if(nu.length){st.tu.push(...nu.map(x=>x[0]));save();if(lastLv)setTimeout(()=>fx("title",nu[0][0],nu[0][1]+(nu.length>1?" +"+(nu.length-1)+" more":"")),1200);}
   const eq=TT.find(x=>x[0]===st.title);
@@ -426,6 +516,29 @@ function fx(kind,big,sub){
   o.onclick=()=>o.remove();document.body.appendChild(o);setTimeout(()=>o.remove(),2600);
 }
 let lbc="Overall";
+const SI={Maths:["linear-gradient(135deg,#1d4ed8,#0ea5e9)",'<rect x="5" y="3" width="14" height="18" rx="2"/><rect x="8" y="6" width="8" height="3"/><path d="M9 13h.01M12 13h.01M15 13h.01M9 17h.01M12 17h.01M15 17h.01"/>'],Physics:["linear-gradient(135deg,#6d28d9,#3b82f6)",'<ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.4" fill="#fff"/>'],Chemistry:["linear-gradient(135deg,#047857,#34d399)",'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9"/>'],Fitness:["linear-gradient(135deg,#5b21b6,#8b5cf6)",'<path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/>'],"Mental health":["linear-gradient(135deg,#be185d,#a855f7)",'<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3zM12 4v16"/>'],Skill:["linear-gradient(135deg,#a16207,#facc15)",'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="#fff"/>']};
+function sheet(html){
+  const o=document.createElement("div");o.className="sheet";
+  o.innerHTML=`<div class="shb">${html}<button class="alt" style="margin-top:12px;width:100%">Close</button></div>`;
+  o.onclick=e=>{if(e.target===o||e.target.tagName==="BUTTON")o.remove();};
+  document.body.appendChild(o);
+}
+function pfpPick(file){
+  if(!file)return;
+  const rd=new FileReader();
+  rd.onload=()=>{
+    const im=new Image();
+    im.onload=()=>{
+      const n=256,c=document.createElement("canvas");c.width=c.height=n;
+      const m=Math.min(im.width,im.height);
+      c.getContext("2d").drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,n,n);
+      st.pfp=c.toDataURL("image/jpeg",.85);save();render();note("Profile picture saved.");
+    };
+    im.onerror=()=>note("That image could not be read.");
+    im.src=rd.result;
+  };
+  rd.readAsDataURL(file);
+}
 function myCard(){const tc=tctx(),l={},x={};S.forEach(s=>{l[s]=tc.l[s];x[s]=Math.floor(st.subs[s]);});return{n:st.name,ov:tc.ov,tot:tc.tot,rk:R[st.ri]+(st.mod>0?"+":st.mod<0?"-":""),t:st.title,lv:l,sx:x,av:st.av,u:Date.now()};}
 function cleanCard(c){
   if(!c||typeof c!=="object")return null;
@@ -504,7 +617,7 @@ function del(i){st.shop.splice(i,1);save();render();}
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-a]");if(!b)return;
   const a=b.dataset.a,k=b.dataset.k;
-  if(a==="tab"){tab=k;note("");render();}
+  if(a==="tab"){tab=k;note("");render();window.scrollTo(0,0);}
   else if(a==="use")use(k);
   else if(a==="buy")buy(+k);
   else if(a==="fw")fw(+k);
@@ -514,6 +627,8 @@ document.addEventListener("click",e=>{
   else if(a==="tt"){st.title=st.title===k?"":k;save();render();}
   else if(a==="lb"){lbc=k;render();}
   else if(a==="rf"){delete st.fr[k];save();render();}
+  else if(a==="bell"){sheet("<h2 style=\"margin-top:0\">Recent events</h2>"+(st.ev.length?st.ev.map(x=>`<div class="li mute">${esc(x)}</div>`).join(""):`<div class="mute">Nothing yet.</div>`));st.evs=st.ev.length;save();render();}
+  else if(a==="subs"){sheet("<h2 style=\"margin-top:0\">All subjects</h2>"+S.map(x=>`<div class="li"><b>${x}</b><span><span class="lv">Lvl ${info(st.subs[x]).l}</span> <span class="mute">${f(st.subs[x])} exp</span></span></div>`).join(""));}
 });
 
 $("sel").innerHTML=S.map(s=>`<option>${s}</option>`).join("");
@@ -568,6 +683,9 @@ $("snd").onclick=()=>{st.mute=!st.mute;save();render();};
 $("pnb").onclick=()=>{const n=$("pname").value.trim().slice(0,16);if(!n){note("Enter a player name.");return;}st.name=n;save();render();note("Name saved.");};
 $("mycard").onclick=()=>{const code="GBE1:"+btoa(unescape(encodeURIComponent(JSON.stringify(myCard()))));$("cardta").value=code;$("cardta").select();try{navigator.clipboard.writeText(code);}catch(e){}note("Card copied. Send it to your friends.");};
 $("addcard").onclick=()=>{const n=addCards($("cardta").value);$("cardta").value="";render();note(n?`Added ${n} card${n>1?"s":""}.`:"No new valid cards found.");};
+$("pfpb").onclick=()=>$("pfpf").click();
+$("pfpf").onchange=e=>{pfpPick(e.target.files[0]);e.target.value="";};
+$("pfpx").onclick=()=>{st.pfp="";save();render();note("Profile picture removed.");};
 $("exp").onclick=()=>{
   const ta=$("ta");ta.value=JSON.stringify(st);ta.select();
   try{navigator.clipboard.writeText(ta.value);}catch(e){}
